@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineNova | Registro</title>
+  <link rel="stylesheet" href="../styles/registro.css">
+</head>
+<body>
+
+  <main class="pagina-registro">
+
+    <section class="tarjeta-registro">
+
+      <div class="logo">
+        <span class="icono-logo">▶</span>
+        <span>CINE<strong>NOVA</strong></span>
+      </div>
+
+      <h1>Crear cuenta</h1>
+
+      <p class="texto-bienvenida">
+        Registrate para comprar y alquilar peliculas o series.
+      </p>
+
+      <form id="formularioRegistro">
+
+        <div class="grupo-formulario">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" placeholder="Introduce tu nombre" required>
+        </div>
+
+        <div class="grupo-formulario">
+          <label for="usuario">Usuario</label>
+          <input type="text" id="usuario" placeholder="Elige un usuario" required>
+        </div>
+
+        <div class="grupo-formulario">
+          <label for="email">Correo electronico</label>
+          <input type="email" id="email" placeholder="ejemplo@email.com" required>
+        </div>
+
+        <div class="grupo-formulario">
+          <label for="contrasena">Contrasena</label>
+
+          <div class="caja-contrasena">
+            <input type="password" id="contrasena" placeholder="Introduce una contrasena" required>
+            <button type="button" id="botonVerContrasena" class="boton-ojo">ojo</button>
+          </div>
+        </div>
+
+        <div class="grupo-formulario">
+          <label for="confirmarContrasena">Confirmar contrasena</label>
+
+          <div class="caja-contrasena">
+            <input type="password" id="confirmarContrasena" placeholder="Repite la contrasena" required>
+            <button type="button" id="botonVerConfirmar" class="boton-ojo">ojo</button>
+          </div>
+        </div>
+
+        <button type="submit" class="boton-registro">
+          Registrarse
+        </button>
+
+        <p class="mensaje" id="mensaje"></p>
+
+      </form>
+
+      <p class="texto-login">
+        Ya tienes cuenta?
+        <a href="sesion.html">Inicia sesion</a>
+      </p>
+
+      <a href="inicio.html" class="volver-inicio">Volver al inicio</a>
+
+    </section>
+
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="../scripts/registro.js"></script>
+</body>
+</html>

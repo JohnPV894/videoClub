@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineNova | Iniciar sesion</title>
+  <link rel="stylesheet" href="../styles/sesiones.css" />
+</head>
+<body>
+
+  <main class="pagina-inicio-sesion">
+
+    <section class="tarjeta-inicio-sesion">
+      <div class="marca">
+        <div class="icono-marca">▶</div>
+        <h1>CINE<span>NOVA</span></h1>
+      </div>
+
+      <h2>Iniciar sesion</h2>
+
+      <p class="bienvenida">
+        Bienvenido de nuevo a <span>CineNova</span>
+      </p>
+
+      <form id="loginForm">
+        <div class="caja-campo">
+          <input 
+            type="text" 
+            id="usuario" 
+            placeholder="Usuario" 
+            required 
+          />
+        </div>
+
+        <div class="caja-campo">
+          <input 
+            type="password" 
+            id="contrasena" 
+            placeholder="Contrasena" 
+            required 
+          />
+        </div>
+
+        <button type="submit" class="boton-iniciar-sesion">
+          Enviar
+        </button>
+      </form>
+
+      <p class="registro">
+        No tienes cuenta?
+        <a href="registro.html">Registrate</a>
+      </p>
+
+      <a href="inicio.html" class="volver-inicio">
+        Volver al inicio
+      </a>
+    </section>
+
+  </main>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="../scripts/sesiones.js"></script>
+
+</body>
+</html>

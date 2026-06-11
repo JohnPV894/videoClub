@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineNova | Carrito</title>
+  <link rel="stylesheet" href="../styles/styles.css" />
+</head>
+<body>
+
+  <header class="barra-navegacion">
+    <div class="logotipo">
+      <span class="icono-logotipo">▶</span>
+      <span>CINE<strong>NOVA</strong></span>
+    </div>
+
+    <nav class="menu-principal">
+      <a href="inicio.html">Inicio</a>
+      <a href="peliculas.html">Peliculas</a>
+      <a href="series.html">Series</a>
+    </nav>
+
+    <div class="acciones-navegacion">
+      <a href="carrito.html" class="icono-carrito">🛒 <span id="cartCount">0</span></a>
+      <a href="sesion.html" class="icono-usuario">👤</a>
+    </div>
+  </header>
+
+  <main class="inicio pagina-catalogo">
+    <section class="seccion-catalogo">
+      <div class="titulo-seccion">
+        <span>🛒</span>
+        <h3>Mi carrito</h3>
+      </div>
+      <div id="listaCarrito" class="lista-carrito"></div>
+      <div class="total-carrito" id="totalCarrito"></div>
+      <button id="botonComprarCarrito" class="boton-comprar-carrito" type="button">Comprar items</button>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="../scripts/app.js"></script>
+</body>
+</html>

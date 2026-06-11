@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineNova | Series</title>
+  <link rel="stylesheet" href="../styles/styles.css" />
+</head>
+<body>
+
+  <header class="barra-navegacion">
+    <div class="logotipo">
+      <span class="icono-logotipo">▶</span>
+      <span>CINE<strong>NOVA</strong></span>
+    </div>
+
+    <nav class="menu-principal">
+      <a href="inicio.html">Inicio</a>
+      <a href="peliculas.html">Peliculas</a>
+      <a href="series.html" class="activo">Series</a>
+    </nav>
+
+    <div class="acciones-navegacion">
+      <form class="caja-busqueda" id="searchForm">
+        <input type="text" id="searchInput" placeholder="Buscar serie..." />
+        <button type="submit">Buscar</button>
+      </form>
+
+      <a href="carrito.html" class="icono-carrito">🛒 <span id="cartCount">0</span></a>
+      <a href="sesion.html" class="icono-usuario">👤</a>
+    </div>
+  </header>
+
+  <main class="inicio pagina-catalogo">
+    <section class="seccion-catalogo">
+      <div class="titulo-seccion">
+        <span>📺</span>
+        <h3>Series</h3>
+      </div>
+      <div class="fila-peliculas catalogo-completo" id="series"></div>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="../scripts/app.js"></script>
+</body>
+</html>

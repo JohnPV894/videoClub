@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineNova | Inicio</title>
+  <link rel="stylesheet" href="../styles/styles.css" />
+</head>
+<body>
+
+  <header class="barra-navegacion">
+    <div class="logotipo">
+      <span class="icono-logotipo">▶</span>
+      <span>CINE<strong>NOVA</strong></span>
+    </div>
+
+    <nav class="menu-principal">
+      <a href="inicio.html" class="activo">Inicio</a>
+      <a href="peliculas.html">Peliculas</a>
+      <a href="series.html">Series</a>
+    </nav>
+
+    <div class="acciones-navegacion">
+      <form class="caja-busqueda" id="searchForm">
+        <input type="text" id="searchInput" placeholder="Buscar pelicula o serie..." />
+        <button type="submit">Buscar</button>
+      </form>
+
+      <div class="menu-idioma">
+        <button class="boton-menu" id="languageBtn" type="button">
+          ☰ <span id="selectedLanguage">ES</span>
+        </button>
+
+        <ul class="lista-idiomas" id="languageList">
+          <li data-lang="ES">Espanol</li>
+          <li data-lang="EN">Ingles</li>
+          <li data-lang="FR">Frances</li>
+          <li data-lang="PT">Portugues</li>
+          <li data-lang="IT">Italiano</li>
+        </ul>
+      </div>
+
+      <a href="carrito.html" class="icono-carrito">🛒 <span id="cartCount">0</span></a>
+      <a href="sesion.html" class="icono-usuario">👤</a>
+    </div>
+  </header>
+
+  <main class="inicio">
+    <section class="portada">
+      <div class="contenido-portada">
+        <span class="etiqueta">DESTACADA</span>
+        <h1 id="portadaTitulo">DUNE</h1>
+        <h2 id="portadaSubtitulo">PARTE II</h2>
+        <p id="portadaDescripcion">La guerra por Arrakis ha comenzado. El destino del universo esta en juego.</p>
+        <p class="datos-portada" id="portadaDatos"></p>
+        <div class="botones-portada">
+          <button class="boton-primario boton-carrito" id="portadaAlquilar" type="button">▶ Alquilar ahora</button>
+          <button class="boton-secundario boton-carrito" id="portadaComprar" type="button">Comprar</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion-catalogo">
+      <div class="titulo-seccion">
+        <span>🔥</span>
+        <h3>Mas rentadas</h3>
+      </div>
+      <div class="fila-peliculas" id="populares"></div>
+    </section>
+
+    <section class="seccion-catalogo">
+      <div class="titulo-seccion">
+        <span>🎬</span>
+        <h3>Peliculas</h3>
+      </div>
+      <div class="fila-peliculas" id="peliculas"></div>
+    </section>
+
+    <section class="seccion-catalogo">
+      <div class="titulo-seccion">
+        <span>📺</span>
+        <h3>Series</h3>
+      </div>
+      <div class="fila-peliculas" id="series"></div>
+    </section>
+
+    <section class="seccion-catalogo">
+      <div class="titulo-seccion">
+        <span>⭐</span>
+        <h3>Recomendadas para ti</h3>
+      </div>
+      <div class="fila-peliculas" id="recomendadas"></div>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="../scripts/app.js"></script>
+</body>
+</html>
